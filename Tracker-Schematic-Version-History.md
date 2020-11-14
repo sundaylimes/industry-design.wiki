@@ -2,17 +2,18 @@
 
 ![image](https://user-images.githubusercontent.com/64668053/99158923-dbcf3980-268c-11eb-85a0-ca1a4895d94e.png)
 
-The timing of the nRF24L01 only allows for distance calculation in increments of about 60 feet. The Decawave DWM1000 is specifically designed for distance calculations and has various resolution modes down to increments of 10 centimeters.
-This design implements the use of the Decawave DWM1000 ([datasheet](https://www.decawave.com/sites/default/files/resources/dwm1000-datasheet-v1.3.pdf)) as a solution to the problems introduced by the nRF24L0 2.4 GHz transceiver.
+> This design implements the use of the Decawave DWM1000 (([datasheet](https://www.decawave.com/sites/default/files/resources/dwm1000-datasheet-v1.3.pdf))) as a solution to the problems introduced by the nRF24L0 2.4 GHz transceiver. The timing of the nRF24L01 only allows for distance calculation in increments of about 60 feet. The DWM1000  is specifically designed for distance calculations and has various resolution modes down to increments of 10 centimeters.
 
 The speaker circuit has been updated.
+
+The LED circuit has recently been redesigned using the 74HC154D 4-to-16 line decoder/demultiplexer ([datasheet](https://assets.nexperia.com/documents/data-sheet/74HC_HCT154.pdf)), but this is not yet reflected in the schematic.
 
 # Tracker Schematic v.2 02 November 2020
 
 ![](https://i.postimg.cc/FRRG9NV8/Tracker-V1.png)
 
 
-This design implements the use of a single-chip 2.4 GHz transceiver, nRF24L01 ([datasheet](https://www.sparkfun.com/datasheets/Components/nRF24L01_prelim_prod_spec_1_2.pdf)) as a solution to the problems introduced by the third-order bandpass filter. 
+> This design implements the use of a single-chip 2.4 GHz transceiver, nRF24L01 ([datasheet](https://www.sparkfun.com/datasheets/Components/nRF24L01_prelim_prod_spec_1_2.pdf)) as a solution to the problems introduced by the third-order bandpass filter. 
 
 # Tracker Schematic v.1 28 October 2020
 

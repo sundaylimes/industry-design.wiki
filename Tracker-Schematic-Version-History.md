@@ -1,22 +1,34 @@
+# Tracker Schematic v.4 16 November 2020
+## Power Supply Circuit
+[![Screenshot-2020-11-18-040020.jpg](https://i.postimg.cc/90J8HCzg/Screenshot-2020-11-18-040020.jpg)](https://postimg.cc/hQQb9FLV)
+## Processor, Transciever, and Speaker Feedback Circuit
+[![Screenshot-2020-11-18-040131.jpg](https://i.postimg.cc/XvSghpQ7/Screenshot-2020-11-18-040131.jpg)](https://postimg.cc/Hrz58Wqf)
+## LED Array Feedback Circuit
+[![Screenshot2020-11-18-035858.jpg](https://i.postimg.cc/g01b1y1L/Screenshot2020-11-18-035858.jpg)](https://postimg.cc/DWQNXGv7)
+
+The latest version of the schematic implements sixteen four-pin RGB LEDs. Each pin of a given LED corresponds to either red, green, or blue light emission, or ground. This increases the number of 4-to-16 decoder chips from one to three; one chip corresponds to either the red, green, or blue pin on each of the sixteen total LEDs. Each of the 4-to-16 decoder pins can only light a single LED at a given time, meaning that a maximum of three LEDs can be lit simultaneously. Our code will strobe through each LED at a minimum frequency of 100Hz to achieve the effect that all desired LEDs are on simultaneously. The LEDs are now active low so that their input current is drawn from the power supply and not through the 4-to-16 decoders. Each decoder chip has a pin tied to high to control the "off" state of the active low LEDs, as there is no default off state on the 4-to-16 decoders. Two additional pins on the processor are dedicated to controlling the 4-to-16 decoder chips.
+
+Because most of the Atmel ATMega382-AU pins are in use, we chose to omit the voltage control functionality on the voltage-frequency control portion of the speaker driving circuit. We justify this with the fact that the LEDs are more attractive than the quality of the sound feedback functionality, and that the quality of the sound functionality saturates at a low threshold due to our decision to use a small, 32Ω speaker. With this new aspect of the design, all of the pins on the Atmel ATMega328-AU are in use. 
+
 # Tracker Schematic v.3 13 November 2020
 
-![image](https://user-images.githubusercontent.com/64668053/99158923-dbcf3980-268c-11eb-85a0-ca1a4895d94e.png)
+[![Screenshot-2020-11-18-040910.jpg](https://i.postimg.cc/63NY7zSX/Screenshot-2020-11-18-040910.jpg)](https://postimg.cc/GBqkVPd7)
 
-This design implements the use of the Decawave DWM1000 (([datasheet](https://www.decawave.com/sites/default/files/resources/dwm1000-datasheet-v1.3.pdf))) as a solution to the problems introduced by the nRF24L0 2.4 GHz transceiver. The clocking frequency of the nRF24L01 only allows for distance calculation in increments of about 60 feet. The DWM1000 has a higher clocking frequency and is specifically designed for distance calculations. It has various resolution modes down to increments of 10 centimeters.
+This design implements the use of the Decawave DWM1000 ranger (([datasheet](https://www.decawave.com/sites/default/files/resources/dwm1000-datasheet-v1.3.pdf))) as a solution to the problems introduced by the nRF24L0 2.4 GHz transceiver. The clocking frequency of the nRF24L01 only allows for time-of-flight distance calculation in increments of about 60 feet. The DWM1000 has a higher clocking frequency and is specifically designed for distance calculations. It has various resolution modes, with accuracy down to increments of 10 centimeters.
 
 The speaker circuit has been updated.
 
-The LED circuit has recently been redesigned using the 74HC154D 4-to-16 line decoder/demultiplexer ([datasheet](https://assets.nexperia.com/documents/data-sheet/74HC_HCT154.pdf)), but this is not yet reflected in the schematic.
+   The LED circuit has recently been redesigned using the 74HC154D 4-to-16 line decoder/demultiplexer ([datasheet](https://assets.nexperia.com/documents/data-sheet/74HC_HCT154.pdf)), but this is not yet reflected in the schematic.
 
-# Tracker Schematic v.2 02 November 2020
+# Tracker Schematic v.2 28 October 2020
 
-![](https://i.postimg.cc/FRRG9NV8/Tracker-V1.png)
+[![Screenshot-2020-11-18-041633.jpg](https://i.postimg.cc/Y08HDvgv/Screenshot-2020-11-18-041633.jpg)](https://postimg.cc/Fkf87sTv)
 
 
 This design implements the use of a single-chip 2.4 GHz transceiver, nRF24L01 ([datasheet](https://www.sparkfun.com/datasheets/Components/nRF24L01_prelim_prod_spec_1_2.pdf)) as a solution to the problems introduced by the third-order bandpass filter. 
 
 # Tracker Schematic v.1 28 October 2020
 
-![](https://i.postimg.cc/FRRG9NV8/Tracker-V1.png)
+[![Tracker-V1.png](https://i.postimg.cc/FRRG9NV8/Tracker-V1.png)](https://postimg.cc/DW916VDP)
 
 This design implements a passive third-order bandpass filter. The -3dB corner frequencies are at about 2.275GHz and 2.51GHz for a bandwidth of about 0.235GHz. Although the filter does achieve the desired peak at 2.4GHz, the system is extremely sensitive to component value changes. The order of magnitude of the inductor L2 directly alters the value of the Q point. As the order of magnitude of the value of L2 decreases, the Q point increases. At that point, the center frequency becomes unreasonably sensitive to the value for the capacitor, C1. The effect of the capacitor's component value is not within the tolerance of actual components.

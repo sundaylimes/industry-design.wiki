@@ -18,7 +18,8 @@ At this point, the following tasks are imminent:
 * Add a 10mH capacitor on the connection to the power and reference power supply pins in the Atmel ATMega328-Au to mitigate any ripple on the line.
 
 * Add a 10mH capacitor to the connection to the power supply pin on the Decawave DWM1000.
-Check trace widths to ensure that they are at least 6 mils wide.
+
+* Check trace widths to ensure that they are at least 6 mils wide.
 
 * Add a pull-up resistor to the reset pin of the Atmel ATMega328-AU
 
@@ -30,9 +31,9 @@ Check trace widths to ensure that they are at least 6 mils wide.
 
 This design implements the use of the Decawave DWM1000 ranger (([datasheet](https://www.decawave.com/sites/default/files/resources/dwm1000-datasheet-v1.3.pdf))) as a solution to the problems introduced by the nRF24L0 2.4 GHz transceiver. The clocking frequency of the nRF24L01 only allows for time-of-flight distance calculation in increments of about 60 feet. The DWM1000 has a higher clocking frequency and is specifically designed for distance calculations. It has various resolution modes, with accuracy down to increments of 10 centimeters.
 
-The speaker circuit has been updated.
+The speaker circuit has been updated to facilitate both frequency (tonality) and volume control.
 
-   The LED circuit has recently been redesigned using the 74HC154D 4-to-16 line decoder/demultiplexer ([datasheet](https://assets.nexperia.com/documents/data-sheet/74HC_HCT154.pdf)), but this is not yet reflected in the schematic.
+The LED circuit is redesigned using the 74HC154D 4-to-16 line decoder/demultiplexer ([datasheet](https://assets.nexperia.com/documents/data-sheet/74HC_HCT154.pdf)), but this is not yet reflected in the schematic.
 
 
 

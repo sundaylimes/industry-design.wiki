@@ -3,7 +3,7 @@
 #### Power Supply Circuit
 [![Screenshot-2020-11-18-040020.jpg](https://i.postimg.cc/90J8HCzg/Screenshot-2020-11-18-040020.jpg)](https://postimg.cc/hQQb9FLV)
 #### Processor, Transciever, and Speaker Feedback Circuit
-[![Screenshot-2020-11-18-040131.jpg](https://i.postimg.cc/XvSghpQ7/Screenshot-2020-11-18-040131.jpg)](https://postimg.cc/Hrz58Wqf)
+[![Screenshot1.png](https://i.postimg.cc/s2qcCG5X/Screenshot1.png)](https://postimg.cc/GBPYk27w)
 #### LED Array Feedback Circuit
 [![Screenshot2020-11-18-035858.jpg](https://i.postimg.cc/g01b1y1L/Screenshot2020-11-18-035858.jpg)](https://postimg.cc/DWQNXGv7)
 

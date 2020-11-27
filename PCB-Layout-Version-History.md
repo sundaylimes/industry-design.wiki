@@ -8,4 +8,10 @@ Our final board submission is four layers; a ground plane, a power plane, and tw
 
 [![ECE451-PCB-2-Layer.png](https://i.postimg.cc/XYDw5kLg/ECE451-PCB-2-Layer.png)](https://postimg.cc/PCYpsZBL)
 
-The first draft of our PC layout is two layers; a ground plane, and a signal plane which distributes power. Test points have not yet been added. 
+The first draft of our PC layout is two layers; a ground plane, and a signal plane which distributes power. 
+
+The RGB LEDs are arranged in a circle around the perimeter of the board. 
+
+It is also important to note that the ground plane on the application board affects the Decawave DWM1000 antenna radiation pattern. The ground plane does not extend to below the Decawave DWM1000 antenna in order to give the most vertically polarized radiation pattern. 
+
+Test points have not yet been added. 

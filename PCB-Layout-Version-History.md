@@ -1,4 +1,4 @@
-## PCB Layout v.2 October 18, 2020
+## PCB Layout v.2 November 19, 2020
 
 <p align="center">
   <img src="https://i.postimg.cc/6qBkWDGt/PCB-Collage.jpg">
@@ -10,7 +10,7 @@
 
 Our final board submission is four layers; a ground plane, a power plane, and two signal planes, one of which runs north=south, and the other which runs east-west. 
 
-## PCB Layout v.1 October 12, 2020
+## PCB Layout v.1 November 17, 2020
 <p align="center">
    <img src="https://i.postimg.cc/XYDw5kLg/ECE451-PCB-2-Layer.png">
 </p>

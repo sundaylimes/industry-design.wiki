@@ -35,9 +35,7 @@ v.3 3 December 2020
   <img src="https://i.postimg.cc/CM7BX5sW/Physical-Model.png">
 </p>
 
-<p align="center">
-  <img src="https://i.postimg.cc/VkJXN12R/L1-v3.png">
-</p>
+[![L1-Block-Diagram.png](https://i.postimg.cc/bNKPMcy6/L1-Block-Diagram.png)](https://postimg.cc/JGcSDFBJ)
 
 ## Design Specifications:
 

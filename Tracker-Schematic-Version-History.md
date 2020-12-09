@@ -1,3 +1,11 @@
+## - - -  - - - - - - - - - - - - Tracker Schematic v.5 19 November 2020 - - - - - - - - - - - - -
+
+[![image.png](https://i.postimg.cc/Hs61qKrN/image.png)](https://postimg.cc/QHKz5fkg)
+
+* Test points stemming from the Decawave DWM1000 and Atmel ATMega328-AU are incorporated.
+
+* Added a pull-up resistor to the reset pin of the Atmel ATMega328-AU
+
 ## - - -  - - - - - - - - - - - - Tracker Schematic v.4 18 November 2020 - - - - - - - - - - - - -
 
 #### Power Supply Circuit
@@ -7,7 +15,7 @@
 #### LED Array Feedback Circuit
 [![Screenshot2020-11-18-035858.jpg](https://i.postimg.cc/g01b1y1L/Screenshot2020-11-18-035858.jpg)](https://postimg.cc/DWQNXGv7)
 
-The latest version of the schematic implements sixteen four-pin RGB LEDs. Each pin of a given LED corresponds to either red, green, or blue light emission, or ground. This increases the number of 4-to-16 decoder chips from one to three; one chip corresponds to either the red, green, or blue pin on each of the sixteen total LEDs. Each of the 4-to-16 decoder pins can only light a single LED at a given time, meaning that a maximum of three LEDs can be lit simultaneously. Our code will strobe through each LED at a minimum frequency of 100Hz to achieve the effect that all desired LEDs are on simultaneously. The LEDs are now active low so that their input current is drawn from the power supply and not through the 4-to-16 decoders. Each decoder chip has a pin tied to high to control the "off" state of the active low LEDs, as there is no default off state on the 4-to-16 decoders. Two additional pins on the processor are dedicated to controlling the 4-to-16 decoder chips.
+This version of the schematic implements sixteen four-pin RGB LEDs. Each pin of a given LED corresponds to either red, green, or blue light emission, or ground. This increases the number of 4-to-16 decoder chips from one to three; one chip corresponds to either the red, green, or blue pin on each of the sixteen total LEDs. Each of the 4-to-16 decoder pins can only light a single LED at a given time, meaning that a maximum of three LEDs can be lit simultaneously. Our code will strobe through each LED at a minimum frequency of 100Hz to achieve the effect that all desired LEDs are on simultaneously. The LEDs are now active low so that their input current is drawn from the power supply and not through the 4-to-16 decoders. Each decoder chip has a pin tied to high to control the "off" state of the active low LEDs, as there is no default off state on the 4-to-16 decoders. Two additional pins on the processor are dedicated to controlling the 4-to-16 decoder chips.
 
 Because most of the Atmel ATMega382-AU pins are in use, we chose to omit the voltage control functionality on the voltage-frequency control portion of the speaker driving circuit. We justify this with the fact that the LEDs are more attractive than the quality of the sound feedback functionality, and that the quality of the sound functionality saturates at a low threshold due to our decision to use a small, 32Ω speaker. With this new aspect of the design, all of the pins on the Atmel ATMega328-AU are in use. 
 

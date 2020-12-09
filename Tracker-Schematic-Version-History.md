@@ -4,7 +4,11 @@
 
 * Test points stemming from the Decawave DWM1000 and Atmel ATMega328-AU are incorporated.
 
-* Added a pull-up resistor to the reset pin of the Atmel ATMega328-AU
+* Added a pull-up resistor to the reset pin of the Atmel ATMega328-AU. 
+
+* Added 6 pin pinhead "JP3".
+
+* Replaced ceramic resonator with the corresponding available part.
 
 ## - - -  - - - - - - - - - - - - Tracker Schematic v.4 18 November 2020 - - - - - - - - - - - - -
 

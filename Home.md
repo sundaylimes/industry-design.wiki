@@ -31,9 +31,12 @@ v.3 3 December 2020
   <img src="https://i.postimg.cc/bv6YLShT/UML-Model.png">
 </p>
 
+### L0 Block Diagram 
 <p align="center">
-  <img src="https://i.postimg.cc/CM7BX5sW/Physical-Model.png">
+  <img src="https://i.postimg.cc/02D9hZYR/Physical-Model.jpg">
 </p>
+
+### L1 Block Diagram
 
 [![L1-Block-Diagram.png](https://i.postimg.cc/bNKPMcy6/L1-Block-Diagram.png)](https://postimg.cc/JGcSDFBJ)
 

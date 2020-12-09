@@ -1,4 +1,4 @@
-## - - -  - - - - - - - - - - - - Tracker Schematic v.4 16 November 2020 - - - - - - - - - - - - -
+## - - -  - - - - - - - - - - - - Tracker Schematic v.4 18 November 2020 - - - - - - - - - - - - -
 
 #### Power Supply Circuit
 [![Screenshot-2020-11-18-040020.jpg](https://i.postimg.cc/90J8HCzg/Screenshot-2020-11-18-040020.jpg)](https://postimg.cc/hQQb9FLV)
@@ -45,7 +45,7 @@ This design implements the use of a single-chip 2.4 GHz transceiver, nRF24L01 ([
 
 
 
-## - - - - - - - - - - - - - - - Tracker Schematic v.1 28 October 2020 - - - - - - - - - - - - - 
+## - - - - - - - - - - - - - - - Tracker Schematic v.1 22 October 2020 - - - - - - - - - - - - - 
 
 [![gggggg.jpg](https://i.postimg.cc/Gmm5xMqJ/gggggg.jpg)](https://postimg.cc/dLg6q9ML)
 
